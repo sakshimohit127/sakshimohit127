@@ -1,91 +1,19 @@
-## Hi there 👋
+# 💫 About Me:
+👋 Hi, I’m Sakshi — an Electronics and Telecommunication Engineering graduate (Bachelor's of Engineering Degree).<br><br>A Cloud & Software Engineer | Networking | Python | AWS | IoT Enthusiast. I have hands-on experience in software development, cloud computing, cybersecurity, networking and Python through internships and real-world projects. My work spans building IoT systems, optimizing code, exploring AI/ML workflows, and implementing cloud solutions using AWS.
+<br><br>🎓 Education<br>**Bachelor of Engineering — Electronics & Telecommunication**  <br>K.C. College of Engineering and Management Studies  <br>CGPA: 9.0<br><br> 💼 Internships<br>**Software Engineering — JPMorgan**<br>- Analyzed code and improved system performance<br>- Built solutions following industry standards<br><br>**Cyber Security — TATA**<br>- Learned threat detection, incident response, vulnerability analysis<br><br>**AI/ML — AICTE AWS**<br>- Worked with Amazon SageMaker<br>- Understood ML workflows<br><br>**Python Intern — Sahu Technologies**<br>- Developed automation scripts<br>- Debugged applications<br><br>💻 I enjoy solving problems, learning new technologies, and developing practical applications that create real impact.<br><br>🔧 Tech Stack:<br>• Languages: Python, C++, Java, SQL, JavaScript<br>• Web: HTML, CSS, React.js<br>• Cloud & DevOps: AWS (EC2, S3, RDS, IAM, Lambda), Linux, Ubuntu<br>• Cybersecurity & Networking: Threat Analysis, Vulnerability Assessment, TCP/IP, DNS, VPN, Subnetting<br>• Tools: Git, Microsoft 365, Excel<br><br>🚀 Projects include:<br>• IoT-based Fall Detection System<br>• Adaptive Telemedicine Ventilator prototype<br>• FPGA ALU Implementation<br>• Arduino Smart Security System<br><br>🌱 Currently exploring: Cloud architecture, AI/ML, Generative AI, and scalable backend systems.<br><br>📫 Open to entry-level roles in Software Development, Networking, Cloud, and IT.
 
-<h1 align="center">Hi 👋 I'm Sakshi Mohit</h1>
 
-<p align="center">
-Cloud & Software Engineer | Python | AWS | IoT Enthusiast
-</p>
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ sakshimohit) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sakshimohit127@gmail.com) 
 
-<p align="center">
-<img src="assets/profile.gif" width="90%">
-</p>
-
----
-
-## 👩‍💻 About Me
-I am an Electronics and Telecommunication Engineering graduate from Mumbai with a strong interest in Cloud Computing, Software Development, and Cybersecurity.  
-I enjoy building real-world solutions, exploring new technologies, and continuously improving my technical skills.
-
-My experience includes internships in software engineering, cybersecurity, AI/ML, and Python development where I worked on practical industry-style tasks and learned modern workflows.
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Perl](https://img.shields.io/badge/perl-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Framework7](https://img.shields.io/badge/framework7-%23EE350F.svg?style=for-the-badge&logo=framework7&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Phoenix Framework](https://img.shields.io/badge/phoenixframework-%23FD4F00.svg?style=for-the-badge&logo=phoenixframework&logoColor=black) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![CloudBees](https://img.shields.io/badge/CloudBees-1997B5&?logo=cloudbees&logoColor=white&style=for-the-badge) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Gitpod](https://img.shields.io/badge/gitpod-f06611.svg?style=for-the-badge&logo=gitpod&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Packer](https://img.shields.io/badge/packer-%23E7EEF0.svg?style=for-the-badge&logo=packer&logoColor=%2302A8EF) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) ![Zigbee](https://img.shields.io/badge/zigbee-%23EB0443.svg?style=for-the-badge&logo=zigbee&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=sakshimohit127&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=sakshimohit127&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=sakshimohit127&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=sakshimohit127&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🎓 Education
-**Bachelor of Engineering — Electronics & Telecommunication**  
-K.C. College of Engineering and Management Studies  
-CGPA: 9.0
-
----
-
-## 💼 Internships
-**Software Engineering — JPMorgan**
-- Analyzed code and improved system performance
-- Built solutions following industry standards
-
-**Cyber Security — TATA**
-- Learned threat detection, incident response, vulnerability analysis
-
-**AI/ML — AICTE AWS**
-- Worked with Amazon SageMaker
-- Understood ML workflows
-
-**Python Intern — Sahu Technologies**
-- Developed automation scripts
-- Debugged applications
-
----
-
-## 🚀 Projects
-- Adaptive Telemedic Ventilator  
-- FPGA ALU Implementation  
-- Fall Guard — Elderly Fall Detection using STM32  
-- Smart Digital Security System using Arduino  
-
----
-
-## 🛠 Skills
-**Languages:** Python, Java, C++  
-**Web:** HTML, CSS, React  
-**Cloud:** AWS (EC2, S3, IAM, Lambda)  
-**Networking:** TCP/IP, DNS, VLAN, VPN  
-**Tools:** Linux, Ubuntu, Git, Excel  
-
----
-
-## 📜 Certifications
-- Google IT Support  
-- Python Programming (Coursera)  
-- Cisco Introduction to Networks  
-- React JS Masterclass  
-- AWS Cyber Security  
-
----
-
-## 🎯 Career Goal
-I aim to work in a growth-oriented environment where I can contribute to cloud and software solutions while continuously learning and building impactful technology.
-
----
-
-## 🎥 My Introduction Script
-Hi, I’m Sakshi Mohit, an Electronics and Telecommunication graduate based in Mumbai.
-
-I’m passionate about cloud computing, software development, and cybersecurity. During my internships with JPMorgan, TATA, and AWS programs, I gained hands-on experience solving real-world technical problems.
-
-I enjoy building projects that combine hardware and software — from IoT security systems to cloud applications. I’m currently looking for opportunities where I can contribute, grow, and create meaningful technology.
-
----
-female software engineer coding, cloud icons floating, modern aesthetic animation loop, pastel tech theme
-
-## 📫 Connect With Me
-LinkedIn: https://www.linkedin.com/in/sakshimohit  
-Email: sakshimohit127@gmail.com
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
